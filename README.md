@@ -1,13 +1,27 @@
-# ESP32 CCTV Surveillance System
+# ARGUS — ESP32 CCTV Surveillance System
 
 Complete CCTV surveillance solution with multiple deployment options. Supports both **ESP32-S3 hardware** with camera and **Python** for laptop/PC.
+
+
+## Contents
+
+- [Project Options](#project-options)
+- [Quick Start](#quick-start)
+- [Hardware Requirements](#hardware-requirements)
+- [Features](#features)
+- [Arduino IDE Setup](#arduino-ide-setup)
+- [Web Interface](#web-interface)
+- [Configuration](#configuration)
+- [Python Version Features](#python-version-features)
+- [License](#license)
+
+**At a glance:** 2 implementations (ESP32-S3 firmware + Python PC) · live `/stream` + `/status` web UI · face-recognition known-face lookup · Twilio SMS alerts (env-configured)
 
 ## Project Options
 
 | Version | Description | Best For |
 |---------|-------------|----------|
 | **Arduino** | Single-file sketch, easy upload | Quick setup, beginners |
-| **PlatformIO** | Modular C++ project | Professional development |
 | **Python** | Face detection & recognition | Advanced features on PC |
 
 ---
@@ -68,6 +82,11 @@ HREF     -> 7
 - Modern web dashboard
 - Photo capture
 - Status monitoring
+
+
+![ARGUS system architecture](docs/assets/architecture.png)
+
+*System diagram generated from the verified firmware/Python structure in this repo (illustration, not a screenshot).*
 
 ---
 
