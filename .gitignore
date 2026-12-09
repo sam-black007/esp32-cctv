@@ -19,6 +19,9 @@ unknown_faces/
 face_dataset/
 *.jpg
 *.png
+# README visuals stay tracked (captured face images above stay ignored)
+!docs/assets/*.png
+!docs/assets/*.svg
 
 # IDE
 .vscode/
